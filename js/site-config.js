@@ -18,15 +18,27 @@ window.SITE = {
   ],
   "bodies": [
     [
-      "juan",
-      "卷"
+      "benji",
+      "本纪"
+    ],
+    [
+      "biao",
+      "表"
+    ],
+    [
+      "zhi",
+      "志"
+    ],
+    [
+      "liezhuan",
+      "列传"
     ]
   ],
   "chapterWord": "篇",
-  "catalogTitle": "共 133 篇目录",
+  "catalogTitle": "共 135 篇目录",
   "readerTabLabel": "篇",
   "seriesTitle": "二十四史深度本体论",
-  "totalChapters": 133,
+  "totalChapters": 135,
   "totalVolumes": 135,
   "heroMetaBase": "6 轴 × 7 层正交本体",
   "bodyNote": "女真立国始末，志书条理整饬。",
